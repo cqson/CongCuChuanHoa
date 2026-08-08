@@ -1,0 +1,30 @@
+﻿<ESRI.Configuration xmlns="http://schemas.esri.com/Desktop/AddIns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Name>CongCuChuanHoa</Name>
+  <AddInID>{87128e66-c15b-4395-ab6b-d09c58286d86}</AddInID>
+  <Description>Cong cu chuan hoa</Description>
+  <Version>1.0</Version>
+  <Image>Images\CongCuChuanHoa.png</Image>
+  <Author>CQS</Author>
+  <Company>XNPTCN</Company>
+  <Date>7-8-2026</Date>
+  <Targets>
+    <Target name="Desktop" version="10.7" />
+  </Targets>
+  <AddIn language="CLR" library="CongCuChuanHoa.dll" namespace="CongCuChuanHoa">
+    <ArcMap>
+      <Commands>
+        <!-- Sửa thẻ Tool thành Button, giữ nguyên các thuộc tính bên trong -->
+        <Button id="XNPTCN_CongCuChuanHoa_ChuanHoaKhongGian" class="ChuanHoaKhongGian" message="Công cụ chuẩn hóa không gian cho một số đối tượng" caption="Chuẩn hóa không gian" tip="Chuẩn hóa không gian" category="XNPTCN" image="Images\ChuanHoaKhongGian.png" />
+      </Commands>
+
+      <Toolbars>
+        <Toolbar id="XNPTCN_CongCuChuanHoa_Toolbar" caption="Công Cụ Chuẩn Hóa" showInitially="true">
+          <Items>
+            <!-- refID phải trùng khớp chính xác với id của Button ở trên -->
+            <Button refID="XNPTCN_CongCuChuanHoa_ChuanHoaKhongGian" />
+          </Items>
+        </Toolbar>
+      </Toolbars>
+    </ArcMap>
+  </AddIn>
+</ESRI.Configuration>
